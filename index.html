@@ -95,6 +95,14 @@ td.step{font-family:var(--mono);font-size:.85rem;white-space:nowrap;color:var(--
 .principles b{font-family:var(--display);font-size:1.02rem}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .note{border-left:3px solid var(--eosin);padding:4px 0 4px 16px;max-width:68ch}
+.sections{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.section-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:8px;align-content:start}
+.section-card h3{color:var(--hema)}
+.section-card ul{margin:0;padding-left:18px}
+.btn{display:inline-block;justify-self:start;background:var(--hema);color:#fff;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:8px}
+.btn:hover{filter:brightness(1.1)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#12161C}}
+:root[data-theme="dark"] .btn{color:#12161C}
 
 /* day header */
 .dayhead{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end}
@@ -160,7 +168,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 36px;font-size:.88rem
     <p class="lede">Three weekly sessions that make research trainees (graduate students, postdocs, and clinical residents and fellows doing research rotations) comfortable using AI in their own research: how it works, how it fails, and how to put it to work on real data.</p>
     <div class="facts">
       <span><b>3 weekly sessions</b> × 3.5 hours</span>
-      <span><b>Dates:</b> to be announced (same weekday, three consecutive weeks)</span>
+      <span><b>Spring 2027:</b> three sections, Friday afternoons (<a href="#register">register</a>)</span>
       <span><b>Instructor:</b> Marcus R. Breese, PhD</span>
     </div>
   </div>
@@ -172,6 +180,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 36px;font-size:.88rem
     <button role="tab" id="tab-day1" aria-controls="p-day1" aria-selected="false">Day 1 <small>How AI works</small></button>
     <button role="tab" id="tab-day2" aria-controls="p-day2" aria-selected="false">Day 2 <small>Your data + LLMs</small></button>
     <button role="tab" id="tab-day3" aria-controls="p-day3" aria-selected="false">Day 3 <small>AI-assisted coding</small></button>
+    <button role="tab" id="tab-register" aria-controls="p-register" aria-selected="false">Register <small>Spring 2027</small></button>
   </div>
 </nav>
 
@@ -595,6 +604,52 @@ footer{border-top:1px solid var(--line);padding-block:20px 36px;font-size:.88rem
     <div class="sess-h"><span class="clock">3:25</span><h3>Workshop close</h3><span class="chip c-talk">5 min</span></div>
     <p>Your VM stays up for one week. Public data only; REALLMS for anything sensitive. You keep your notebooks, server code, chat exports, the plan template, the code-review checklist, and your disclosure. Final survey.</p>
   </div>
+</section>
+
+<!-- ============ REGISTER ============ -->
+<section class="panel" id="p-register" role="tabpanel" aria-labelledby="tab-register" hidden>
+
+  <div class="block">
+    <span class="eyebrow">Spring 2027 · IU School of Medicine</span>
+    <h2>Register for a section</h2>
+    <p>The workshop runs three times this spring. Each section is one workshop over three consecutive Friday afternoons; choose the section where you can attend all three sessions.</p>
+    <div class="sections">
+      <div class="section-card"><h3>Section A</h3><ul><li>Friday, Jan 22</li><li>Friday, Jan 29</li><li>Friday, Feb 5</li></ul></div>
+      <div class="section-card"><h3>Section B</h3><ul><li>Friday, Feb 12</li><li>Friday, Feb 19</li><li>Friday, Feb 26</li></ul></div>
+      <div class="section-card"><h3>Section C</h3><ul><li>Friday, Apr 9</li><li>Friday, Apr 16</li><li>Friday, Apr 23</li></ul></div>
+    </div>
+    <div class="tbl"><table>
+      <tbody>
+        <tr><td class="key">Time</td><td>1:00–4:30 PM, with breaks (tentative)</td></tr>
+        <tr><td class="key">Location</td><td>To be announced</td></tr>
+        <tr><td class="key">Credit</td><td>Not for credit</td></tr>
+        <tr><td class="key">Section size</td><td>About 10–15 participants, to keep it hands-on</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">If a section fills up, we may ask you to choose another.</p>
+  </div>
+
+  <div class="two">
+    <div class="block">
+      <h2>Who it's for</h2>
+      <p>Open to IU School of Medicine graduate students, and designed with wet-lab students in mind. No programming experience is required. Familiarity with the command line or HPC systems, including IU's Research Desktop (RED), is helpful but not required.</p>
+    </div>
+    <div class="block">
+      <h2>Before you register</h2>
+      <ul>
+        <li>Commit to all three Fridays of one section. Sessions build on each other.</li>
+        <li>Bring a laptop with a current web browser. No software installation is needed.</li>
+        <li>Only public data is used. Do not bring patient or other protected data.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="block">
+    <!-- Replace with the Qualtrics survey link when it is ready:
+    <a class="btn" href="QUALTRICS_SURVEY_URL" target="_blank" rel="noopener">Register with IU Login</a> -->
+    <p><b>Registration opens soon.</b> Sign-up uses IU Qualtrics with your IU Login.</p>
+  </div>
+
 </section>
 
 </div>
