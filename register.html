@@ -1,17 +1,17 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fbfaf7;color:#1c1d1f}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Register: AI Tools for Biomedical Researchers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --ground:#F4F6F8; --surface:#FFFFFF; --ink:#18212B; --muted:#5A6573; --line:#DCE1E8;
-  --hema:#4638A0;      /* hematoxylin: talk / accent */
-  --eosin:#C23C72;     /* eosin: hands-on */
+  --ground:#FBFAF7; --surface:#FFFFFF; --ink:#1C1D1F; --muted:#5D6066; --line:#E2DFD8;
+  --hema:#990000;      /* IU crimson: actions, links, talk */
+  --eosin:#B0701A;     /* amber: hands-on */
   --teal:#1F7F7A;      /* discussion */
-  --brk:#C9D0D8;       /* break */
-  --hema-soft:#ECEAF8; --eosin-soft:#FBE9F0; --teal-soft:#E3F3F1;
-  --code-bg:#EEF0F4;
+  --brk:#D3CFC6;       /* break */
+  --hema-soft:#F6E9E9; --eosin-soft:#FBF1E1; --teal-soft:#E3F3F1;
+  --code-bg:#F1EEE8;
   --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body:"Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -19,16 +19,16 @@
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     color-scheme:dark;
-    --ground:#12161C; --surface:#1A2029; --ink:#E6EAF0; --muted:#9BA6B4; --line:#2C3542;
-    --hema:#A99CF5; --eosin:#EE7FA9; --teal:#5CC7BF; --brk:#3A4452;
-    --hema-soft:#262346; --eosin-soft:#3A1D2A; --teal-soft:#15312F; --code-bg:#232B36;
+    --ground:#141516; --surface:#1B1C1E; --ink:#ECECEA; --muted:#A3A6AB; --line:#2C2E31;
+    --hema:#E06A6A; --eosin:#E0A84A; --teal:#5CC7BF; --brk:#3A3C40;
+    --hema-soft:#2A1C1C; --eosin-soft:#2E2414; --teal-soft:#15312F; --code-bg:#25272A;
   }
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --ground:#12161C; --surface:#1A2029; --ink:#E6EAF0; --muted:#9BA6B4; --line:#2C3542;
-  --hema:#A99CF5; --eosin:#EE7FA9; --teal:#5CC7BF; --brk:#3A4452;
-  --hema-soft:#262346; --eosin-soft:#3A1D2A; --teal-soft:#15312F; --code-bg:#232B36;
+  --ground:#141516; --surface:#1B1C1E; --ink:#ECECEA; --muted:#A3A6AB; --line:#2C2E31;
+  --hema:#E06A6A; --eosin:#E0A84A; --teal:#5CC7BF; --brk:#3A3C40;
+  --hema-soft:#2A1C1C; --eosin-soft:#2E2414; --teal-soft:#15312F; --code-bg:#25272A;
 }
 *{box-sizing:border-box}
 body{background:var(--ground);color:var(--ink);font:17px/1.6 var(--body);}
@@ -101,8 +101,8 @@ td.step{font-family:var(--mono);font-size:.85rem;white-space:nowrap;color:var(--
 .section-card ul{margin:0;padding-left:18px}
 .btn{display:inline-block;justify-self:start;background:var(--hema);color:#fff;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:8px}
 .btn:hover{filter:brightness(1.1)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#12161C}}
-:root[data-theme="dark"] .btn{color:#12161C}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#141516}}
+:root[data-theme="dark"] .btn{color:#141516}
 
 /* day header */
 .dayhead{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end}
